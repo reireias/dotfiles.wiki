@@ -20,10 +20,19 @@ $ make dotfiles && make dependencies
 ## setup for neovim
 
 ```console
+# python
 $ asdf plugin-add python
 $ asdf install python 3.7.5
 $ asdf global python 3.7.5
 $ pip install pynvim
+
+# Node.js
+$ asdf plugin-add nodejs
+$ bash ~/.asdf/plugins/nodejs/bin/import-release-team-keyring
+$ asdf install nodejs 12.9.1
+$ asdf global nodejs 12.9.1
+$ npm i -g yarn
+
 # start neovim and install plugins
 $ vi
 # set plugins
