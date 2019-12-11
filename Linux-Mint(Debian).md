@@ -23,4 +23,9 @@ $ make dotfiles && make dependencies
 $ asdf plugin-add python
 $ asdf install python 3.7.5
 $ asdf global python 3.7.5
+$ pip install pynvim
+# start neovim and install plugins
+$ vi
+# set plugins
+:UpdateRemotePlugin
 ```
